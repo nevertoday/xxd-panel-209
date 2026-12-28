@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 209｜Minimal Paper-based Image Archive: compresses a photo into one small image module, like a memory cut from the original and kept in an archive, placed off-centre, against an edge or cropped on a large near-white paper page, so the page, margins and a faint fold carry the composition. Colour comes from the photo: a very light natural paper tone, one calm main colour and one spot of livelier light or colour as the emotional focus. Small, sparse archive-style captions, titles or notes sit at the image edge or in the margins, and the paper shows only faint fibre, folds and a scanned-print feel. The result reads more as an edited photobook page than an illustration. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-209 or asks for minimal archival, photobook-page or quiet paper-based editorial layouts from a photo.",
-  "short_description": "极简纸张影像档案：把照片压成纸面上的一小块图像，配档案式小字和一处情绪亮点，像一页摄影书",
+  "short_description": "折痕纸方框·局部裁切·画廊月讯：把照片压成纸面上的一小块图像，配档案式小字和一处情绪亮点，像一页摄影书",
   "zh-CN": {
-    "name": "极简纸张影像档案",
+    "name": "折痕纸方框·局部裁切·画廊月讯",
+    "old_name": "极简纸张影像档案",
+    "open": "原本铺满画幅的景和人，缩成巴掌大一块。带折痕的纸面，大半让给大标题和图注。",
+    "points": [
+      {
+        "title": "恶搞的碰指也进了图鉴",
+        "text": "豚鼠触指那张，它正伸爪碰对面手指。左边写着「小小一触，为了更大的世界」。右下标「Fig. 01」。拿正经话接这一碰，滑稽场面真有了图鉴架势。",
+        "sample": "sample-09.png"
+      },
+      {
+        "title": "把蓝天裁掉后的枯树",
+        "text": "沙漠枯树那张，小图贴在折痕纸上，上缘微微发白。蓝天裁在框外，沙壁脚下的小树也抹掉了。少了这些杂景，黑树干和枝杈顶着橙红沙壁，显得格外利落。",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "照片别整张搬，先想好最要人看哪儿，就裁到那儿。枯树不要天，合影不要路人，裁小了反倒耐看，四周空着也没别的来抢。拿手机里的旧照试试，裁掉一半常常更好。",
+    "trick_prompt": "极简编辑海报，近白纸面带极轻折痕；主体裁成小比例局部偏心放，留大片空白，提原图主色与亮色，四周排标题图注。",
+    "when": "背景开阔、耐裁的照片：沙漠枯树、海边跑车、绿坡小屋，或一个抓人的小动作。",
     "tagline": "把照片压成纸面上的一小块图像，配几行档案式小字，像一页被认真保存的摄影书。",
     "look": "照片被压缩成一个小比例的图像模块，像从原照片中截取并收藏的一段记忆，可以偏心、贴边或局部裁切。大片近白纸面是画面的主要结构，和小图、文字、页边、纸张折痕一起形成安静的阅读节奏。颜色从照片里取：极浅的自然纸色、一个沉静的主色，再留一处更有生命力的光或亮色作情绪焦点。文字是细小疏朗的档案式标注，如标题、图注或记录性短句，排在图像边缘或页边；纸面带极轻的纤维、折痕和扫描印刷感。",
     "traits": [
