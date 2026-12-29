@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 209｜Minimal Paper-based Image Archive: compresses a photo into one small image module, like a memory cut from the original and kept in an archive, placed off-centre, against an edge or cropped on a large near-white paper page, so the page, margins and a faint fold carry the composition. Colour comes from the photo: a very light natural paper tone, one calm main colour and one spot of livelier light or colour as the emotional focus. Small, sparse archive-style captions, titles or notes sit at the image edge or in the margins, and the paper shows only faint fibre, folds and a scanned-print feel. The result reads more as an edited photobook page than an illustration. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-209 or asks for minimal archival, photobook-page or quiet paper-based editorial layouts from a photo.",
+  "skill_description": "XXD Panel 209｜Creased Paper Frame · Selective Cropping · Gallery Newsletter: compresses a photo into one small image module, like a memory cut from the original and kept in an archive, placed off-centre, against an edge or cropped on a large near-white paper page, so the page, margins and a faint fold carry the composition. Colour comes from the photo: a very light natural paper tone, one calm main colour and one spot of livelier light or colour as the emotional focus. Small, sparse archive-style captions, titles or notes sit at the image edge or in the margins, and the paper shows only faint fibre, folds and a scanned-print feel. The result reads more as an edited photobook page than an illustration. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-209 or asks for minimal archival, photobook-page or quiet paper-based editorial layouts from a photo.",
   "short_description": "折痕纸方框·局部裁切·画廊月讯：把照片压成纸面上的一小块图像，配档案式小字和一处情绪亮点，像一页摄影书",
   "zh-CN": {
     "name": "折痕纸方框·局部裁切·画廊月讯",
@@ -41,7 +41,24 @@
     ]
   },
   "en": {
-    "name": "Minimal Paper-based Image Archive",
+    "name": "Creased Paper Frame · Selective Cropping · Gallery Newsletter",
+    "old_name": "Minimal Paper-based Image Archive",
+    "open": "A scene and its people, once spread across the whole frame, shrink to a palm-sized patch. On the creased paper, most of the space goes to a large headline and captions.",
+    "points": [
+      {
+        "title": "Even a cheeky finger touch belongs in the catalogue",
+        "text": "In the guinea pig image, the guinea pig reaches out a paw to touch a finger extended from the opposite side. The headline on the left reads “A Small Touch for a Bigger World”. The lower right is marked “Fig. 01”. Pair that touch with solemn words, and the funny scene really does take on the air of a catalogue entry.",
+        "sample": "sample-09.png"
+      },
+      {
+        "title": "The tree after the blue sky is cropped out",
+        "text": "In the desert tree image, a small picture sits on creased paper, its top edge faintly pale. The blue sky is cropped beyond the frame, and the small trees at the foot of the dune have been removed too. With those distractions gone, the black trunk and branches against the orange-red dune look especially crisp.",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "Don't use the whole photo. First decide what deserves the most attention, then crop to that. A dead tree doesn't need the sky; a group portrait doesn't need passers-by. A tighter crop can be more pleasing to look at, and the open space around it leaves nothing else to compete. Try it with an old photo on your phone; cropping away half often works better.",
+    "trick_prompt": "Minimal editorial poster, near-white paper with very faint creases; a small cropped detail of the subject, placed off-centre, with generous blank space, using the original image's dominant and brightest colours, headline and captions arranged around the edges.",
+    "when": "Photos with open backgrounds that can take a crop: a dead tree in the desert, a sports car by the sea, a house on a green slope, or one small gesture that catches the eye.",
     "tagline": "Shrinks a photo to a small image on a paper page with archive-style captions, like a photobook page.",
     "look": "Your photo is compressed into a small image module, like a fragment of memory cut from the original and kept; it can sit off-centre, against an edge or be cropped. A large near-white paper page is the main structure, and with the small image, the text, the margins and a paper fold it sets up a quiet reading rhythm. Colours come from the photo: a very light natural paper tone, one calm main colour, and one spot of livelier light or colour kept as the emotional focus. Text is small, sparse archive-style labelling, such as a title, caption or short record, set at the image edge or in the margins, and the paper shows only faint fibre, folds and a scanned-print feel.",
     "traits": [
@@ -63,15 +80,32 @@
     ]
   },
   "ja": {
-    "name": "紙の質感を持つ極小画像アーカイブ",
-    "tagline": "写真を紙面の小さな画像に縮め、アーカイブ風の小さな文字を添えて、大切に保管された写真集の一頁のようにします。",
+    "name": "折り目紙の四角枠・部分トリミング・画廊の月報",
+    "old_name": "紙の質感を持つ極小画像アーカイブ",
+    "open": "画面いっぱいに広がっていた景色と人が、手のひらほどの大きさに縮んでいます。折り目のある紙面の大半は、大きな見出しとキャプションに譲っています。",
+    "points": [
+      {
+        "title": "ふざけた指先のタッチも図鑑風に",
+        "text": "モルモットが指先に触れる絵では、前足を伸ばして向かい側の指に触れています。左には「A Small Touch for a Bigger World」（小さなふれあいが、大きな世界へ）、右下には「Fig. 01」とあります。このタッチにかしこまった言葉を添えると、滑稽な場面が、図鑑の一項目のように見えてきます。",
+        "sample": "sample-09.png"
+      },
+      {
+        "title": "青空を切り落とした枯れ木",
+        "text": "砂漠の枯れ木の絵では、折り目のある紙面に小さな画像が置かれ、上端がほんの少し白くなっています。青空は枠の外に切り落とされ、砂丘の手前にあった小さな木も消されています。余計な景色がなくなると、黒い幹と枝が橙赤色の砂丘を背景にすっと伸び、ぐっと引き締まって見えます。",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "写真をそのまま全部入れず、まずいちばん見せたいところを決めて、そこまで切り抜きます。枯れ木なら空を、集合写真なら通りすがりの人を切り落とす。小さく切るとかえって見飽きず、周りに余白を残せばほかのものに目を奪われません。スマホに入っている古い写真で試してみてください。半分切り落とすと、かえってよく見えることがよくあります。",
+    "trick_prompt": "ミニマルなエディトリアルポスター、ほぼ白い紙面にごく薄い折り目。主役を小さめに部分トリミングし、中心からずらして配置。広い余白を残し、元の画像の主色と明るい色を取り入れ、周囲に見出しとキャプションを配置する。",
+    "when": "背景が広く、切り抜きやすい写真に。砂漠の枯れ木、海辺のスポーツカー、緑の斜面の小屋、または目を引くちょっとした動作など。",
+    "tagline": "写真を紙面の小さな画像にまとめ、アーカイブ風の短いキャプションを添えると、丁寧に保存された写真集の1ページのようです。",
     "look": "写真を小さな画像のブロックに凝縮し、元の写真から切り取って保管した記憶の一片のようにします。中心を外したり、端に寄せたり、一部を切り取ったりしてもかまいません。白に近い大きな紙面が画面の主な構造で、小さな画像、文字、余白、紙の折り目とともに静かな読みのリズムをつくります。色は写真から取り、ごく淡い自然な紙の色、落ち着いた主色を一つ、そして気持ちの焦点として生き生きした光や色を一か所だけ残します。文字は小さく間隔の広いアーカイブ風の記載で、見出し、キャプション、記録のような短い言葉を画像の縁や余白に置きます。紙面にはごくかすかな繊維、折り目、スキャンした印刷物のような感触があります。",
     "traits": [
-      "小さな画像ブロック",
+      "小さな画像モジュール",
       "広い余白",
-      "アーカイブの記載",
+      "アーカイブ風の注記",
       "紙の折り目",
-      "一点の明るさ"
+      "ひとつの明るい差し色"
     ],
     "good": [
       "気持ちの焦点になる光や明るい色が一か所ある写真：窓辺の光、一輪の赤い花、街灯",
@@ -85,15 +119,32 @@
     ]
   },
   "ko": {
-    "name": "종이 질감의 미니멀 이미지 아카이브",
-    "tagline": "사진을 종이 위의 작은 이미지로 줄이고 아카이브식 작은 글자를 더해, 정성껏 보관한 사진집의 한 페이지처럼 만듭니다.",
+    "name": "접힌 종이 프레임 · 부분 자르기 · 갤러리 월간 소식지",
+    "old_name": "종이 질감의 미니멀 이미지 아카이브",
+    "open": "원래 화면을 가득 채우던 풍경과 인물이 손바닥만 한 크기로 줄었어요. 접힌 자국이 남은 종이의 대부분은 큰 제목과 캡션이 차지해요.",
+    "points": [
+      {
+        "title": "우스운 손끝 장면도 도감에",
+        "text": "기니피그가 손가락을 건드리는 그림에서는 앞발을 뻗어 맞은편 손가락에 닿고 있어요. 왼쪽에는 'A Small Touch for a Bigger World'(더 큰 세상을 위한 작은 손길)가, 오른쪽 아래에는 'Fig. 01'이 적혀 있어요. 진지한 문구를 이 손끝 장면에 붙이니 우스운 순간이 진짜 도감에 실린 듯한 분위기가 나요.",
+        "sample": "sample-09.png"
+      },
+      {
+        "title": "푸른 하늘을 덜어낸 마른 나무",
+        "text": "사막의 마른 나무 그림은 접힌 자국이 있는 종이 위에 작은 이미지로 놓였고, 윗부분 가장자리가 살짝 희게 바랬어요. 푸른 하늘은 틀 밖으로 잘라내고, 모래 언덕 발치의 작은 나무들도 지웠어요. 군더더기 풍경을 덜어내니 검은 줄기와 가지가 주황빛 모래 언덕을 배경으로 한층 또렷해 보여요.",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "사진을 통째로 옮기지 말고, 가장 보여 주고 싶은 부분을 먼저 정한 다음 거기에 맞춰 잘라요. 마른 나무에는 하늘이 없어도 되고, 단체 사진에는 지나가는 사람이 없어도 돼요. 작게 자르면 오히려 더 볼 만하고, 주변이 비어 있어 시선을 빼앗는 것도 없어요. 휴대전화 속 오래된 사진으로 해 보세요. 절반을 잘라 냈을 때 더 좋은 경우가 많아요.",
+    "trick_prompt": "미니멀 에디토리얼 포스터, 거의 흰 종이 바탕에 아주 옅은 접힌 자국; 주인공을 일부만 잘라 작은 이미지로 치우쳐 배치하고 넓은 여백 남기기, 원본 사진의 주조색과 밝은 색 가져오기, 가장자리에 제목과 캡션 배치",
+    "when": "배경이 넓고 크롭하기 좋은 사진: 사막의 마른 나무, 해변의 스포츠카, 푸른 언덕의 작은 집, 또는 시선을 끄는 작은 동작.",
+    "tagline": "사진을 종이 위 작은 이미지로 줄이고 아카이브식 캡션 몇 줄을 곁들이면, 정성껏 간직한 사진집의 한 페이지 같아요.",
     "look": "사진을 작은 이미지 블록으로 압축해 원본에서 잘라 보관한 기억의 한 조각처럼 보이게 합니다. 중심에서 비켜나거나 가장자리에 붙거나 일부가 잘려도 됩니다. 흰색에 가까운 넓은 종이 면이 화면의 주된 구조이고, 작은 이미지, 글자, 여백, 종이 접힌 자국과 함께 조용한 읽기의 리듬을 만듭니다. 색은 사진에서 가져와 아주 옅은 자연스러운 종이색, 차분한 주색 하나, 그리고 감정의 초점이 되는 더 생기 있는 빛이나 색 한 곳을 남깁니다. 글자는 작고 성긴 아카이브식 표기로 제목, 캡션, 기록 같은 짧은 문장을 이미지 가장자리나 여백에 둡니다. 종이에는 아주 옅은 섬유, 접힌 자국, 스캔한 인쇄물 같은 느낌만 있습니다.",
     "traits": [
-      "작은 이미지 블록",
+      "작은 이미지 모듈",
       "넓은 여백",
-      "아카이브 표기",
-      "종이 접힘",
-      "밝은 한 점"
+      "아카이브 캡션",
+      "종이의 접힌 자국",
+      "한 군데의 밝은 포인트"
     ],
     "good": [
       "감정의 초점이 될 빛이나 밝은 색이 한 곳 있는 사진: 창가의 빛, 빨간 꽃 한 송이, 가로등",
@@ -107,15 +158,32 @@
     ]
   },
   "ar": {
-    "name": "أرشيف صور ورقي بسيط",
-    "tagline": "يصغّر الصورة إلى صورة صغيرة على صفحة ورقية مع تعليقات أرشيفية قليلة، كصفحة من كتاب صور محفوظ بعناية.",
+    "name": "إطار ورقي مربع ذو ثنيات · قص موضعي · نشرة معرض شهرية",
+    "old_name": "أرشيف صور ورقي بسيط",
+    "open": "ينكمش المشهد والأشخاص الذين ملؤوا الصورة الأصلية إلى مساحة بحجم الكف. يترك الورق ذو الثنيات معظم الصفحة للعنوان الكبير وتعليقات الصورة.",
+    "points": [
+      {
+        "title": "لمسة مازحة في دليل مصوّر",
+        "text": "في صورة خنزير غينيا الذي يلمس إصبعاً، يمدّ الحيوان قائمته الأمامية ليلامس إصبعاً ممدوداً من الجهة المقابلة. على اليسار عبارة «A Small Touch for a Bigger World» (لمسة صغيرة لعالم أكبر). وفي أسفل اليمين التسمية «Fig. 01». حين تقترن هذه اللمسة بعبارة جادة، يكتسب المشهد الطريف هيئة صفحة من دليل مصوّر.",
+        "sample": "sample-09.png"
+      },
+      {
+        "title": "شجرة يابسة بعد قص السماء",
+        "text": "في صورة شجرة الصحراء اليابسة، تظهر الصورة الصغيرة على ورق ذي ثنيات، وتبدو حافتها العليا بيضاء قليلاً. تُقص السماء الزرقاء خارج الإطار، وتُمحى أيضاً الأشجار الصغيرة عند أسفل الكثيب الرملي. بعد حذف هذه التفاصيل، يبرز جذع الشجرة الأسود وأغصانها أمام الجدار الرملي البرتقالي المحمر بوضوح.",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "لا تنقل الصورة كاملة؛ حدّد أولاً ما يستحق أن تراه العين، ثم قصّ الصورة حوله. لا حاجة إلى السماء مع الشجرة اليابسة، ولا إلى المارة مع صورة جماعية. أحياناً تصبح الصورة أوقع حين تصغر، كما أن المساحة الفارغة حولها لا تترك شيئاً ينافسها. جرّب ذلك بصورة قديمة في هاتفك؛ فكثيراً ما يكون قص نصفها أفضل.",
+    "trick_prompt": "ملصق تحريري بسيط، سطح ورقي قريب من الأبيض مع ثنيات خفيفة جداً؛ قصّ الموضوع في صورة صغيرة ووضعها بعيداً عن المركز، مع مساحة فارغة واسعة، واستلهام اللون الأساسي ولون إبراز زاهٍ من الصورة الأصلية، وترتيب العنوان وتعليقات الصورة حولها.",
+    "when": "صور ذات خلفية واسعة وتتحمل القص: شجرة يابسة في الصحراء، سيارة رياضية عند البحر، بيت على منحدر أخضر، أو حركة صغيرة لافتة.",
+    "tagline": "يحوّل الصورة إلى وحدة تصويرية صغيرة على صفحة ورقية، ترافقها بضعة أسطر توثيقية، كأنها صفحة من كتاب صور محفوظ بعناية.",
     "look": "تُضغط صورتك في وحدة صورية صغيرة، كأنها شذرة من الذاكرة اقتُطعت من الأصل وحُفظت؛ وقد تبتعد عن المركز أو تلامس حافة أو يُقتطع جزء منها. صفحة ورقية واسعة قريبة من البياض هي البنية الرئيسية، وتصنع مع الصورة الصغيرة والنص والهوامش وثنية في الورق إيقاع قراءة هادئاً. تُستمد الألوان من الصورة: درجة ورق طبيعية فاتحة جداً، ولون رئيسي هادئ واحد، وبقعة واحدة من ضوء أو لون أكثر حيوية تبقى مركزاً للمشاعر. النص تسميات أرشيفية صغيرة متباعدة، كعنوان أو تعليق أو سطر تسجيلي قصير، عند حافة الصورة أو في الهوامش، ولا يظهر على الورق إلا أثر باهت من الألياف والثنيات وإحساس الطباعة الممسوحة ضوئياً.",
     "traits": [
-      "وحدة صورية صغيرة",
-      "فراغ واسع",
+      "وحدة تصويرية صغيرة",
+      "مساحة بيضاء واسعة",
       "تعليقات أرشيفية",
-      "ثنية الورق",
-      "بقعة مضيئة واحدة"
+      "ثنيات الورق",
+      "موضع إبراز واحد"
     ],
     "good": [
       "صور فيها ضوء أو بقعة زاهية واحدة تحمل المزاج: ضوء عند نافذة، زهرة حمراء، مصباح شارع",

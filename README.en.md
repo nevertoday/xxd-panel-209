@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 209｜Minimal Paper-based Image Archive
+# XXD Panel 209｜Creased Paper Frame · Selective Cropping · Gallery Newsletter
 
 **Shrinks a photo to a small image on a paper page with archive-style captions, like a photobook page.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+A scene and its people, once spread across the whole frame, shrink to a palm-sized patch. On the creased paper, most of the space goes to a large headline and captions.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-09.png" alt="Even a cheeky finger touch belongs in the catalogue"><br><strong>Even a cheeky finger touch belongs in the catalogue</strong><br>In the guinea pig image, the guinea pig reaches out a paw to touch a finger extended from the opposite side. The headline on the left reads “A Small Touch for a Bigger World”. The lower right is marked “Fig. 01”. Pair that touch with solemn words, and the funny scene really does take on the air of a catalogue entry.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-05.png" alt="The tree after the blue sky is cropped out"><br><strong>The tree after the blue sky is cropped out</strong><br>In the desert tree image, a small picture sits on creased paper, its top edge faintly pale. The blue sky is cropped beyond the frame, and the small trees at the foot of the dune have been removed too. With those distractions gone, the black trunk and branches against the orange-red dune look especially crisp.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Don't use the whole photo. First decide what deserves the most attention, then crop to that. A dead tree doesn't need the sky; a group portrait doesn't need passers-by. A tighter crop can be more pleasing to look at, and the open space around it leaves nothing else to compete. Try it with an old photo on your phone; cropping away half often works better.
+
+Copy this line:
+
+> Minimal editorial poster, near-white paper with very faint creases; a small cropped detail of the subject, placed off-centre, with generous blank space, using the original image's dominant and brightest colours, headline and captions arranged around the edges.
+
+**When to use it:** Photos with open backgrounds that can take a crop: a dead tree in the desert, a sports car by the sea, a house on a green slope, or one small gesture that catches the eye.
+
+**Formerly:** Minimal Paper-based Image Archive<br>**Keywords:** Small image module · Wide whitespace · Archive captions · Paper fold · One bright spot
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 209 prompt.
 
-- **What it looks like:** Your photo is compressed into a small image module, like a fragment of memory cut from the original and kept; it can sit off-centre, against an edge or be cropped. A large near-white paper page is the main structure, and with the small image, the text, the margins and a paper fold it sets up a quiet reading rhythm. Colours come from the photo: a very light natural paper tone, one calm main colour, and one spot of livelier light or colour kept as the emotional focus. Text is small, sparse archive-style labelling, such as a title, caption or short record, set at the image edge or in the margins, and the paper shows only faint fibre, folds and a scanned-print feel.
-- **Keywords:** Small image module · Wide whitespace · Archive captions · Paper fold · One bright spot
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
